@@ -4,4 +4,4 @@ You'll be able to declare the menu type when creating the provider `ColorfulProv
 
 A list of the current menu types:
 * [Basic menu](https://github.com/xflyiwnl/ColorfulGUI/wiki/Basic-menu)
-* [Multi-page menu]()
+* [Multi-page menu](https://github.com/xflyiwnl/ColorfulGUI/wiki/Multi%E2%80%90page-menu)
