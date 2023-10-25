@@ -4,3 +4,4 @@ You'll be able to declare the menu type when creating the provider `ColorfulProv
 
 A list of the current menu types:
  * https://github.com/xflyiwnl/ColorfulGUI/wiki/Basic-menu[test]
+ * tast
