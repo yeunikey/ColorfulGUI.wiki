@@ -23,3 +23,4 @@ now register the ColorfulGUI class.
 ```java
 ColorfulGUI colorfulGUI = new ColorfulGUI(yourMainClass);
 ```
+it is recommended to declare it at plugin startup, in onEnable and get it from your main class
