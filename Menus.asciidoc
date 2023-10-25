@@ -1,0 +1,2 @@
+There are two types of menus in our library: `Gui`, which is basic and `PaginatedGui`, which is a multi-page menu.
+
