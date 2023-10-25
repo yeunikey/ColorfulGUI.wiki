@@ -16,3 +16,49 @@ add a constructor:
         super(player, updateTime);
     }
 ```
+`updateTime` is responsible for the time to update the inventory, if you don't want the inventory to update then use the first constructor. The update time is specified in seconds.
+
+Now let's add an initializer method:
+```java
+    @Override
+    public void init() {
+
+    }
+```
+This method is called when the inventory is initialized, here we will be adding items
+
+After that, let's add a method to open the inventory to the player:
+```java
+    public static void showGUI(Player player) {
+        colorfulGUI.gui()
+                .title("Test gui!")
+                .rows(5)
+                .holder(new TestInventory(player))
+                .build();
+    }
+```
+In this method, we create a base inventory and set its name, number of rows, and its provider.
+
+As a result, we have such a class-provider:
+```java
+public class TestInventory extends ColorfulProvider<Gui> {
+
+    public TestInventory(Player player) {
+        super(player);
+    }
+
+    @Override
+    public void init() {
+
+    }
+
+    public static void showGUI(Player player) {
+        colorfulGUI.gui()
+                .title("Test gui!")
+                .rows(5)
+                .holder(new TestInventory(player))
+                .build();
+    }
+
+}
+```
