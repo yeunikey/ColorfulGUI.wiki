@@ -37,7 +37,6 @@ public class TestInventory extends ColorfulProvider<Gui> {
 
     @Override
     public void init() {
-        ColorfulGUI colorfulGUI;
         DynamicItem testItem = colorfulGUI.dynamicItem()
                 .material(Material.CLOCK)
                 .name("Clock")
