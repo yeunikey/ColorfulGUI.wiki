@@ -1,25 +1,25 @@
-# ColorfulGUI
+# **ColorfulGUI**
 
-## Setup
- * [Setup]()
-
----
-
-## Documentation
-
- * [Creating provider]()
- * [Menus]()
-   * [Basic menu]()
-   * [Multi-page menu]()
- * [Listeners]()
- * [Items]()
-   * [Static item]()
-   * [Dynamic item]()
- * [Mask]()
+## **Setup**
+ * [**Setup**]()
 
 ---
 
-## Examples
+## **Documentation**
 
- * [Basic menu]()
- * [Multi-page menu]()
+ * [**Creating provider**]()
+ * [**Menus**]()
+   * [**Basic menu**]()
+   * [**Multi-page menu**]()
+ * [**Listeners**]()
+ * [**Items**]()
+   * [**Static item**]()
+   * [**Dynamic item**]()
+ * [**Mask**]()
+
+---
+
+## **Examples**
+
+ * [**Basic menu**]()
+ * [**Multi-page menu**]()
