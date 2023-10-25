@@ -8,7 +8,7 @@
 ## **Documentation**
 
  * [**Creating provider**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Creating-provider)
- * [**Menus**]()
+ * [**Menus**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Menus)
    * [**Basic menu**]()
    * [**Multi-page menu**]()
  * [**Listeners**]()
