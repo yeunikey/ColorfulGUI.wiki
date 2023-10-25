@@ -15,7 +15,7 @@
  * [**Items**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Items)
    * [**Static item**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Static-item)
    * [**Dynamic item**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Dynamic-item)
- * [**Mask**]()
+ * [**Mask**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Mask)
 
 ---
 
