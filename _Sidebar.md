@@ -12,7 +12,7 @@
    * [**Basic menu**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Basic-menu)
    * [**Multi-page menu**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Multi%E2%80%90page-menu)
  * [**Listeners**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Listeners)
- * [**Items**]()
+ * [**Items**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Items)
    * [**Static item**]()
    * [**Dynamic item**]()
  * [**Mask**]()
