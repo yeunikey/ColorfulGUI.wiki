@@ -13,8 +13,8 @@
    * [**Multi-page menu**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Multi%E2%80%90page-menu)
  * [**Listeners**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Listeners)
  * [**Items**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Items)
-   * [**Static item**]()
-   * [**Dynamic item**]()
+   * [**Static item**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Static-item)
+   * [**Dynamic item**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Dynamic-item)
  * [**Mask**]()
 
 ---
