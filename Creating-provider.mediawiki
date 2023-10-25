@@ -1,0 +1,18 @@
+In our library, inventory management is handled by the `ColorfulProvider<T extends Gui>` class. It is responsible for inventory initialization before its creation, as well as for listeners. 
+
+Let's create a base inventory with a provider:
+```java
+public class TestInventory extends ColorfulProvider<Gui> {
+}
+```
+
+add a constructor:
+```java
+    public TestInventory(Player player) {
+        super(player);
+    }
+
+    public TestInventory(Player player, int updateTime) {
+        super(player, updateTime);
+    }
+```
