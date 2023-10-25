@@ -23,4 +23,4 @@
 
  * [**Basic menu**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Basic-menu-example)
  * [**Multi-page menu**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Multi%E2%80%90page-menu)
- * [**Clock menu**]()
+ * [**Clock menu**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Clock-menu-example)
