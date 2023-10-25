@@ -1,4 +1,11 @@
-## ColorfulGUI
+# ColorfulGUI
+
+## Setup
+ * [Setup]()
+
+---
+
+## Documentation
 
  * [Creating provider]()
  * [Menus]()
@@ -9,3 +16,10 @@
    * [Static item]()
    * [Dynamic item]()
  * [Mask]()
+
+---
+
+## Examples
+
+ * [Basic menu]()
+ * [Multi-page menu]()
