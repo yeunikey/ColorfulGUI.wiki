@@ -1,7 +1,7 @@
 # **ColorfulGUI**
 
 ## **Setup**
- * [**Setup**]()
+ * [**Library installation**]()
 
 ---
 
