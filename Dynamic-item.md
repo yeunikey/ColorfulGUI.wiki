@@ -58,7 +58,7 @@ public class TestInventory extends ColorfulProvider<Gui> {
                     event.getItem().setItemMeta(meta);
                     event.getItem().setAmount(LocalDateTime.now().getSecond());
                 }).build();
-        getGui().addMask(testItem);
+        getGui().addItem(testItem);
     }
 
     @Override
