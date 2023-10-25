@@ -21,5 +21,5 @@
 
 ## **Examples**
 
- * [**Basic menu**]()
+ * [**Basic menu**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Basic-menu-example)
  * [**Multi-page menu**]()
