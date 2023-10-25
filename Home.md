@@ -1,1 +1,1 @@
-Welcome to the ColorfulGUI wiki!
+Welcome to the ColorfulGUI library wiki page! Use the sidebar on the right to navigate.
