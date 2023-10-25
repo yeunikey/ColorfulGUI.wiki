@@ -62,3 +62,4 @@ public class TestInventory extends ColorfulProvider<Gui> {
 
 }
 ```
+`colorfulGui` is declared in our main class, the [Library installation](https://github.com/xflyiwnl/ColorfulGUI/wiki/Library-installation) shows how to declare it
