@@ -7,7 +7,7 @@
 
 ## **Documentation**
 
- * [**Creating provider**]()
+ * [**Creating provider**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Creating-provider)
  * [**Menus**]()
    * [**Basic menu**]()
    * [**Multi-page menu**]()
