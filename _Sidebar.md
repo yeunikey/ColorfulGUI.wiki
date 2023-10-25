@@ -1,7 +1,7 @@
 # **ColorfulGUI**
 
 ## **Setup**
- * [**Library installation**]()
+ * [**Library installation**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Library-installation)
 
 ---
 
