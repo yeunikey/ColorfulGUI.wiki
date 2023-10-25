@@ -3,5 +3,5 @@ There are two types of menus in our library: `Gui`, which is basic and `Paginate
 You'll be able to declare the menu type when creating the provider `ColorfulProvider<Gui>` if you want to create a basic menu, `ColorfulProvider<Paginated>` if you want to create a multi-page menu.
 
 A list of the current menu types:
-* https://github.com/xflyiwnl/ColorfulGUI/wiki/Basic-menu[test]
-* test
+* [Basic menu](https://github.com/xflyiwnl/ColorfulGUI/wiki/Basic-menu)
+* [Multi-page menu]()
