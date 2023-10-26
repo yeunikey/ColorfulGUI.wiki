@@ -1,4 +1,4 @@
-# **ColorfulGUI** / ENG
+# **ColorfulGUI / ENG**
 
 ## **Setup**
  * [**Library installation**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Library-installation)
@@ -28,7 +28,7 @@
 
 ---
 
-# **ColorfulGUI** / RU
+# **ColorfulGUI / RU**
 
 ## **Установка**
  * [**Установка библиотеки**](https://github.com/xflyiwnl/ColorfulGUI/wiki/Library-installation)
