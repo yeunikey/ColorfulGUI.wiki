@@ -55,7 +55,7 @@ public class TestInventory extends ColorfulProvider<PaginatedGui> {
     }
 
     public static void showGUI(Player player) {
-        colorfulGUI.gui()
+        colorfulGUI.paginated()
                 .title("Test gui!")
                 .rows(5)
                 .mask(Arrays.asList(
